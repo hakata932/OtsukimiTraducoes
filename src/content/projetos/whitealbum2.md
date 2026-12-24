@@ -8,7 +8,7 @@ order: 1
 # Data da última atualização de progresso, no formato DD/MM/AAAA.
 # Tem prioridade: enquanto esta linha existir, é ela que aparece no site.
 # Apague a linha para a data voltar a ser deduzida do git automaticamente.
-progressDate: 31/08/2026
+progressDate: 23/12/2026
 ---
 
 > **Atenção**: Esse é um patch feito de fãs para fãs sem nenhum fim lucrativo. Também não disponibilizamos o jogo aqui, apenas o patch.
