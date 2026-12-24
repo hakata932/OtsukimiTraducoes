@@ -34,7 +34,7 @@ White Album 2 é um romance dramático que acompanha a história destes três pe
 
 | Rota     | Comum | Koharu | Chiaki | Mari  | Setsuna |
 | -------- | ----- | ------ | ------ | ----- | --------- |
-| Tradução | 23,5% | 100%   | 18,3%  | 87,1% | 100%      |
+| Tradução | 23,5% | 100%   | 30,5%  | 100% | 100%      |
 | Revisão  | 10,2%  | 14%   | 3,4%   | 0%    | 2,2%        |
 
 ### CODA
@@ -60,13 +60,23 @@ Use o executável `pt` dentro dele.
 
 Até o momento, tem o capítulo introdutório, os vídeos nele traduzidos e o começo do closing chapter (traduzido como "capítulo final").
 
+#### Quantos patches terão?
+
+Lançaremos três ao todo. Um deles já foi lançado. O segundo virá com o capítulo final traduzido e o terceiro com o coda.
+
+#### E as músicas cantadas em português, serão obrigatórias?
+
+Esperamos lançar duas versões do patch final: uma com as músicas apenas legendadas e outra com todas as músicas adaptadas, ou seja, cantadas em português por diferentes cantoras interpretando as cantoras originais do jogo (com exceção de cenas in-game e "trailers", iremos nos restringir às aberturas e encerramentos por questão de imersão).
+
 #### O patch funciona se o meu jogo já estiver com a tradução em inglês aplicada?
 
-Sim! Apenas garanta que esteja usando o executável que vem no nosso patch (porém, não recomendamos isso, use uma instalação normal).
+Sim! Apenas garanta que esteja usando o executável que vem no nosso patch (porém, não recomendamos uma instalação com outro patch aplicado previamente. Use uma instalação normal).
 
 #### Onde posso comprar o jogo?
 
-Se quiser digital, use VPN para algum local do Japão e compre pelo Fanza, ou adquira uma cópia física em plataformas como Zenmarket, Neokyo e afins. Não apoiamos pirataria!
+Se quiser digital, use VPN para algum local do Japão e compre pelo [Fanza](https://dlsoft.dmm.co.jp/detail/aquap_0019/) ou adquira uma cópia física (Set IC + CC ou Extended Edition) em plataformas como [Zenmarket](https://zenmarket.jp/pt/), [Neokyo](https://neokyo.com/en) e afins. Não apoiamos pirataria!
+
+Por enquanto, focaremos primeiro em traduzir a versão original do jogo antes de verificar um possível porte para a versão da Steam, agendada para sair em 2027.
 
 #### Notei que algumas letras não têm acento, isso é algum erro de digitação?
 
