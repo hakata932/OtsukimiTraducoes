@@ -35,7 +35,7 @@ White Album 2 é um romance dramático que acompanha a história destes três pe
 | Rota     | Comum | Koharu | Chiaki | Mari  | Setsuna |
 | -------- | ----- | ------ | ------ | ----- | --------- |
 | Tradução | 23,5% | 100%   | 30,5%  | 100% | 100%      |
-| Revisão  | 10,2%  | 14%   | 3,4%   | 0%    | 2,2%        |
+| Revisão  | 10,2%  | 19%   | 3,4%   | 0%    | 2,2%        |
 
 ### CODA
 
