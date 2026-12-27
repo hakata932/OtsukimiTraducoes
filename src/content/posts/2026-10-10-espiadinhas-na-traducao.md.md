@@ -1,6 +1,6 @@
 ---
 title: Espiadinhas da Tradução
-date: 08/03/2026
+date: 10/10/2026
 description: Ansioso para saber como estamos lidando com o texto de White Album 2 na tradução? Então venha ler este post!
 tags: vn, anúncio
 author: Hakata
