@@ -213,7 +213,7 @@ Existe um certo peso aqui que é difícil de acertar a dose na tradução, mas a
 
 >なのに結局、たった一度、その切ない笑顔を見てしまっただけで、全てを水泡に帰すくらい、俺はまだ引きずってる。
 
->Mas no fim, tudo que foi preciso para isso ser в vão, foi uma espiada no seu sorriso deplorável, que fui puxado para o passado.
+>Mas no fim, tudo que foi preciso para isso ser em vão, foi uma espiada no seu sorriso deplorável, que fui puxado para o passado.
 
 >... Nā, Setsuna.
 
@@ -257,7 +257,7 @@ Partindo para outros exemplos, há alguns personagens específicos que gostaria 
 
 >「大学祭が終わって気が抜けたってのはわかるけど、\n楽しいときこそ自らを律することを忘れずにだな…」
 
->"Eu posso entender que você está mais relaxada agora que o festival universitário acabou, mas não se esqueça de ter autodisciplina, mesmo depois de >se divertir…"
+>"Eu posso entender que você está mais relaxada agora que o festival universitário acabou, mas não se esqueça de ter autodisciplina, mesmo depois de se divertir…"
 
 >Chiaki
 
